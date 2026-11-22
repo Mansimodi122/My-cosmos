@@ -11,7 +11,7 @@ import { OpportunitiesPage } from "./pages/OpportunitiesPage";
 import { PapersPage } from "./pages/PapersPage";
 import { PaperPage } from "./pages/PaperPage";
 import { TrendsPage } from "./pages/TrendsPage";
-
+import { SearchPage } from "./pages/SearchPage";
 const router = createBrowserRouter([
   {
     element: <AppShell />,
@@ -19,6 +19,7 @@ const router = createBrowserRouter([
       { path: "/", element: <ExplorePage /> },
       { path: "/papers", element: <PapersPage /> },
       { path: "/papers/:id", element: <PaperPage /> },
+      { path: "/search", element: <SearchPage /> },
       { path: "/map", element: <MapPage /> },
       { path: "/trends", element: <TrendsPage /> },
       { path: "/opportunities", element: <OpportunitiesPage /> },
